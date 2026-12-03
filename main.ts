@@ -11,7 +11,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // specific scene (7am, nine snoozes), and a punchline twist — the clock
 // quits its job instead of apologising.
 const ENTRY =
-  "I rang at seven. You snoozed me nine times, so I filed for early retirement.";
+  "I rang at seven. After nine snoozes, I filed a noise complaint against you.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
