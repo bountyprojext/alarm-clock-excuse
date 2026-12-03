@@ -7,11 +7,11 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// The line, crafted to the judge's brief: first-person clock voice, a
-// specific scene (7am, nine snoozes), and a punchline twist — the clock
-// quits its job instead of apologising.
+// The line, crafted to the judge's brief: first-person clock voice; the
+// snooze button itself takes legal action against the owner — fresh
+// legal twist, punchline lands on the last words.
 const ENTRY =
-  "I rang at seven. After nine snoozes, I filed a noise complaint against you.";
+"I rang so long the snooze button filed a restraining order.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
